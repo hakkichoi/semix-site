@@ -406,6 +406,27 @@
     letter-spacing: 0.04em; line-height: 1.3; margin-top: 4px;
   }
 
+  /* 전체 매물 안내 배너 (semixclub.com) */
+  .listings-club-banner {
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 14px;
+    margin-bottom: 28px; padding: 22px 28px;
+    background: linear-gradient(90deg, #0056b3, #0a6fd6);
+    border-radius: 12px; color: #fff;
+    box-shadow: 0 8px 24px rgba(0,86,179,0.28);
+    transition: transform 0.15s, box-shadow 0.2s;
+  }
+  .listings-club-banner:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,86,179,0.38); }
+  .listings-club-banner:focus-visible { outline: 3px solid #60b0ff; outline-offset: 3px; }
+  .listings-club-text { font-size: 21px; font-weight: 700; line-height: 1.5; word-break: keep-all; }
+  .listings-club-text strong { color: #ffe27a; text-decoration: underline; text-underline-offset: 4px; }
+  .listings-club-go { font-size: 15px; font-weight: 700; color: #0056b3; background: #fff; border-radius: 999px; padding: 10px 22px; white-space: nowrap; }
+  .listings-club-go::after { content: ' ↗'; }
+  @media (max-width: 600px) {
+    .listings-club-banner { padding: 18px 20px; }
+    .listings-club-text { font-size: 17px; }
+  }
+
   /* Card grid */
   .listings-grid {
     display: grid;
@@ -849,6 +870,10 @@
         </div>
       </div>
     </div>
+    <a class="listings-club-banner" href="https://www.semixclub.com" target="_blank" rel="noopener">
+      <span class="listings-club-text" data-i18n-html="listings.clubNotice">전체 매물 현황은 <strong>semixclub.com</strong>에서 확인하세요.</span>
+      <span class="listings-club-go" data-i18n="hero.clubGo">바로가기</span>
+    </a>
     <div id="listingsContainer" class="listings-loading"><p data-i18n="listings.loading">매물 정보를 불러오는 중...</p></div>
   </div>
 </section>
@@ -1089,7 +1114,7 @@ const I18N = {
     'nvidia.h2':'NVIDIA 제품군<br />대량 중개 거래','nvidia.desc':'AI 인프라 수요 급증에 따라 NVIDIA H100·A100 GPU 및 DGX AI 서버의 중개 판매를 전문적으로 취급합니다. 글로벌 공급망을 통해 빠른 조달과 안정적인 거래를 보장합니다.',
     'nvidia.item1':'NVIDIA H100 / H200 / A100 / A800 GPU','nvidia.item2':'DGX H100 / DGX A100 AI 서버','nvidia.item3':'HGX 서버 보드 및 NVLink 스위치','nvidia.item4':'RTX 6000 / RTX A 시리즈 전문가용 GPU',
     'nvidia.card1.label':'GPU 라인업','nvidia.card2.label':'서버 솔루션','nvidia.card3.label':'거래 방식','nvidia.card3.value':'신품 · 중고 · 임대 중개','nvidia.card3.note':'수량·사양·납기에 맞는 최적 조건을 제안합니다.',
-    'listings.eyebrow':'Active Listings','listings.title':'현재 <span>매물 현황</span>','listings.sub':'현재 구매 또는 판매 진행 중인 품목입니다. 관심 있는 항목은 문의하기를 이용해 주세요.','listings.loading':'매물 정보를 불러오는 중...','listings.countLabel':'건 등록 중','listings.more':'자세히 보기 →','listings.doneLink':'거래완료 내역 보기','footer.c4':'거래완료 내역','done.eyebrow':'Completed Deals','done.title':'거래완료 <span>내역</span>','done.sub':'SEMIX를 통해 거래가 완료된 품목입니다. 비슷한 조건의 거래를 원하시면 문의해 주세요.','done.empty':'아직 공개된 거래완료 내역이 없습니다.','done.badge':'거래완료','done.date':'완료 ','done.countLabel':'건 거래완료','done.contact':'비슷한 매물 문의하기','done.back':'← 진행 중 매물 보기','done.seoTitle':'거래완료 내역 | SEMIX','done.prefill':'[거래완료 매물 관련 문의]',
+    'listings.eyebrow':'Active Listings','listings.title':'현재 <span>매물 현황</span>','listings.sub':'현재 구매 또는 판매 진행 중인 품목입니다. 관심 있는 항목은 문의하기를 이용해 주세요.','listings.loading':'매물 정보를 불러오는 중...','listings.countLabel':'건 등록 중','listings.more':'자세히 보기 →','listings.doneLink':'거래완료 내역 보기','listings.clubNotice':'전체 매물 현황은 <strong>semixclub.com</strong>에서 확인하세요.','footer.c4':'거래완료 내역','done.eyebrow':'Completed Deals','done.title':'거래완료 <span>내역</span>','done.sub':'SEMIX를 통해 거래가 완료된 품목입니다. 비슷한 조건의 거래를 원하시면 문의해 주세요.','done.empty':'아직 공개된 거래완료 내역이 없습니다.','done.badge':'거래완료','done.date':'완료 ','done.countLabel':'건 거래완료','done.contact':'비슷한 매물 문의하기','done.back':'← 진행 중 매물 보기','done.seoTitle':'거래완료 내역 | SEMIX','done.prefill':'[거래완료 매물 관련 문의]',
     'listings.empty':'현재 등록된 매물이 없습니다.\n문의하기를 통해 구매·판매 의사를 전달해 주세요.','listings.error':'매물 정보를 불러오지 못했습니다.\n잠시 후 다시 시도해 주세요.',
     'badge.sell':'판매','badge.buy':'구매','badge.reg':'등록','modal.date':'등록일: ','modal.contact':'이 매물 문의하기','views.label':'조회',
     'about.h2':'글로벌 반도체 도매 거래의<br />신뢰할 수 있는 파트너',
@@ -1132,7 +1157,7 @@ const I18N = {
     'nvidia.h2':'NVIDIA Product Line<br />Bulk Brokerage Trading','nvidia.desc':'With surging demand for AI infrastructure, we specialize in brokering NVIDIA H100 and A100 GPUs alongside DGX AI servers.',
     'nvidia.item1':'NVIDIA H100 / H200 / A100 / A800 GPUs','nvidia.item2':'DGX H100 / DGX A100 AI Servers','nvidia.item3':'HGX Server Boards & NVLink Switches','nvidia.item4':'RTX 6000 / RTX A Series Professional GPUs',
     'nvidia.card1.label':'GPU Lineup','nvidia.card2.label':'Server Solutions','nvidia.card3.label':'Transaction Type','nvidia.card3.value':'New · Used · Lease Brokerage','nvidia.card3.note':'We propose the best terms tailored to your quantity, specifications, and delivery schedule.',
-    'listings.eyebrow':'Active Listings','listings.title':'Current <span>Listings</span>','listings.sub':'Items currently available for purchase or sale. Please use the inquiry form for items of interest.','listings.loading':'Loading listings...','listings.countLabel':'items listed','listings.more':'View details →','listings.doneLink':'View Completed Deals','footer.c4':'Completed Deals','done.eyebrow':'Completed Deals','done.title':'Completed <span>Deals</span>','done.sub':'Items successfully traded through SEMIX. Contact us if you are looking for a similar deal.','done.empty':'No completed deals have been published yet.','done.badge':'COMPLETED','done.date':'Closed ','done.countLabel':'deals completed','done.contact':'Inquire About a Similar Item','done.back':'← View Active Listings','done.seoTitle':'Completed Deals | SEMIX','done.prefill':'[Inquiry about a completed deal]',
+    'listings.eyebrow':'Active Listings','listings.title':'Current <span>Listings</span>','listings.sub':'Items currently available for purchase or sale. Please use the inquiry form for items of interest.','listings.loading':'Loading listings...','listings.countLabel':'items listed','listings.more':'View details →','listings.doneLink':'View Completed Deals','listings.clubNotice':'See all listings at <strong>semixclub.com</strong>.','footer.c4':'Completed Deals','done.eyebrow':'Completed Deals','done.title':'Completed <span>Deals</span>','done.sub':'Items successfully traded through SEMIX. Contact us if you are looking for a similar deal.','done.empty':'No completed deals have been published yet.','done.badge':'COMPLETED','done.date':'Closed ','done.countLabel':'deals completed','done.contact':'Inquire About a Similar Item','done.back':'← View Active Listings','done.seoTitle':'Completed Deals | SEMIX','done.prefill':'[Inquiry about a completed deal]',
     'listings.empty':'No listings are currently registered.\nPlease contact us to express your interest.','listings.error':'Failed to load listings.\nPlease try again later.',
     'badge.sell':'SELL','badge.buy':'BUY','badge.reg':'LISTED','modal.date':'Listed: ','modal.contact':'Inquire About This Item','views.label':'views',
     'about.h2':'A Trusted Partner for<br />Global Semiconductor Wholesale',
@@ -1175,7 +1200,7 @@ const I18N = {
     'nvidia.h2':'NVIDIA 产品系列<br />大宗中介交易','nvidia.desc':'随着AI基础设施需求的急剧增长，我们专注于 NVIDIA H100、A100 GPU 及 DGX AI 服务器的中介销售。',
     'nvidia.item1':'NVIDIA H100 / H200 / A100 / A800 GPU','nvidia.item2':'DGX H100 / DGX A100 AI 服务器','nvidia.item3':'HGX 服务器板卡及 NVLink 交换机','nvidia.item4':'RTX 6000 / RTX A 系列专业级 GPU',
     'nvidia.card1.label':'GPU 产品线','nvidia.card2.label':'服务器解决方案','nvidia.card3.label':'交易方式','nvidia.card3.value':'新品 · 二手 · 租赁中介','nvidia.card3.note':'我们将根据您的数量、规格及交货周期提供最优方案。',
-    'listings.eyebrow':'在售清单','listings.title':'当前<span>在售项目</span>','listings.sub':'以下为当前正在采购或销售的项目，如有意向请通过联系表单与我们洽谈。','listings.loading':'正在加载清单...','listings.countLabel':'项在售','listings.more':'查看详情 →','listings.doneLink':'查看成交记录','footer.c4':'成交记录','done.eyebrow':'Completed Deals','done.title':'成交<span>记录</span>','done.sub':'以下为通过 SEMIX 完成交易的项目。如需类似交易，请与我们联系。','done.empty':'暂无公开的成交记录。','done.badge':'已成交','done.date':'成交 ','done.countLabel':'项已成交','done.contact':'咨询类似项目','done.back':'← 查看在售项目','done.seoTitle':'成交记录 | SEMIX','done.prefill':'[关于已成交项目的咨询]',
+    'listings.eyebrow':'在售清单','listings.title':'当前<span>在售项目</span>','listings.sub':'以下为当前正在采购或销售的项目，如有意向请通过联系表单与我们洽谈。','listings.loading':'正在加载清单...','listings.countLabel':'项在售','listings.more':'查看详情 →','listings.doneLink':'查看成交记录','listings.clubNotice':'全部在售信息请访问 <strong>semixclub.com</strong> 查看。','footer.c4':'成交记录','done.eyebrow':'Completed Deals','done.title':'成交<span>记录</span>','done.sub':'以下为通过 SEMIX 完成交易的项目。如需类似交易，请与我们联系。','done.empty':'暂无公开的成交记录。','done.badge':'已成交','done.date':'成交 ','done.countLabel':'项已成交','done.contact':'咨询类似项目','done.back':'← 查看在售项目','done.seoTitle':'成交记录 | SEMIX','done.prefill':'[关于已成交项目的咨询]',
     'listings.empty':'当前暂无在售项目。\n如有采购或销售意向，请通过联系表单与我们联系。','listings.error':'加载清单失败，请稍后重试。',
     'badge.sell':'出售','badge.buy':'求购','badge.reg':'已登记','modal.date':'登记日期：','modal.contact':'询问此项目','views.label':'浏览',
     'about.h2':'全球半导体批发交易的<br />可靠合作伙伴',
